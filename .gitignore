@@ -1,0 +1,41 @@
+# Rendered video & audio outputs (large binaries — regenerate locally)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# Keep generated narration folders clean while keeping directory tracked
+05_output/vo/*
+!05_output/vo/.gitkeep
+
+# Explicitly KEEP showcase preview PNGs for GitHub README
+!05_output/previews/
+!05_output/previews/*.png
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Logs & temporary render artifacts
+*.log
+*.tmp
+temp/
+tmp/
+.ffmpeg_stderr*
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
