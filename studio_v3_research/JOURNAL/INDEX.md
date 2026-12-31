@@ -27,3 +27,4 @@
 1. **Start at the rejections, not the wins.** Reading why we dropped static zooms and credit-based APIs saves weeks of wasted effort.
 2. **Copy the engineering fixes.** The `ffmpeg` `drawbox` width trap (`x=430` instead of `x=(w-220)/2`) and NumPy PCM `-14 LUFS` audio pipeline work for *any* Python video project.
 3. **Follow the upcoming Day 05+ entries** as we test our first real 3D cel-shaded hero shot — mistakes, render times, and screenshots included.
+| Day 05 | 2026-12-31 | First real **Blender 5.x** 3D cel-shaded anime blockout (`build_day05_hero_shot.py` + `day05_hero_preview.png`) rendered on GTX 1650; caught `C:\` save-path & Blender 5.x `FFMPEG` enum changes | [2026-12-31_DAY05_FIRST_BLENDER_3D_RENDER.md](2026-12-31_DAY05_FIRST_BLENDER_3D_RENDER.md) |
